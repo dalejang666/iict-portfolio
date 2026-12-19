@@ -1,10 +1,10 @@
 # 장대일의 개인 과제 포트폴리오
 
-정보문화기술입문에서 진행한 개인 과제 1~6을 모았다. 작품을 실행하거나 각 과제의 보고서를 읽을 수 있다.
+정보문화기술입문에서 진행한 개인 과제 1~6을 모았다. 작품을 실행하거나 각 과제의 설명을 읽을 수 있다.
 
 [GitHub Pages에서 보기](https://dalejang666.github.io/iict-portfolio/)
 
-| 번호 | 과제 | 프로젝트 | 보고서 |
+| 번호 | 과제 | 프로젝트 | 설명 |
 | --- | --- | --- | --- |
 | 1 | 레고 페라리 F1 카 | [열기](https://dalejang666.github.io/iict-portfolio/assignment1/) | [Markdown](assignment1/report.md) |
 | 2 | 랜덤 캐릭터 | [열기](https://dalejang666.github.io/iict-portfolio/assignment2/) | [Markdown](assignment2/report.md) |
