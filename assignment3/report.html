@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>F1 콕핏 | 장대일</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-head"><a href="../index.html">장대일</a><a class="code-link" href="https://github.com/dalejang666/iict-portfolio">GitHub 저장소</a></header>
+  <main class="wrap"><article class="article"><p class="label">Button</p><div class="article-actions"><a href="index.html">프로그램 실행</a><a href="https://github.com/dalejang666/iict-portfolio/blob/main/assignment3/report.md">Markdown 원문</a></div><h1>F1 콕핏</h1>
+<p>운전석에서 출발 신호를 기다리고 직접 변속하는 p5.js 주행 화면.</p>
+<p><img src="../thumbnails/hw3.png" alt="운전석과 앞바퀴, 출발 신호를 보여주는 F1 콕핏 화면"></p>
+<h2>무엇을 만들었나</h2>
+<p>운전석 양옆에 앞바퀴를 두고 그 사이로 차의 노즈와 서스펜션이 보이도록 했다. 출발 신호를 기다리는 동안의 긴장감과, 기어를 올려야 차가 빨라지는 느낌을 버튼으로 구현했다.</p>
+<h2>조작</h2>
+<ol>
+<li>중앙 START 버튼에 마우스를 올리면 테두리가 밝아진다. 누르면 빨간불 다섯 개가 차례로 켜진다.</li>
+<li>빨간불이 꺼지고 초록불이 켜졌을 때 START를 한 번 더 누르면 출발한다.</li>
+<li>주행 중 오른쪽 + 버튼으로 기어를 올린다. 최대 8단까지 올릴 수 있다.</li>
+<li>R 키를 누르면 처음으로 돌아간다.</li>
+</ol>
+<h2>어떻게 구현했나</h2>
+<p><code>phase</code>에 대기, 신호, 출발 가능, 주행 상태를 저장했다. 첫 클릭 뒤 <code>signalTimer</code>를 늘려 신호등이 켜지는 순서를 정했다. 주행 속도는 기어별 제한 속도까지 서서히 올라간다. 8단에서 최고 속도에 닿으면 표시값이 320과 321km/h 사이를 오간다.</p>
+<p>연석, 펜스, 조명과 표지판은 속도에 따라 화면 아래쪽으로 더 빠르게 움직이며 점점 커진다. 화면을 벗어난 요소는 먼 쪽에서 다시 나타난다.</p>
+</article></main>
+  <footer class="site-foot">정보문화기술입문 개인 과제</footer>
+</body>
+</html>

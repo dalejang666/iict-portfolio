@@ -1,0 +1,38 @@
+@font-face{font-family:Ridi;src:url("fonts/RIDIBatang.woff") format("woff");font-display:swap}
+:root{color-scheme:light;--ink:#1e2932;--quiet:#4e5b5c;--paper:#f5f4ee;--line:#d3d7d0;--accent:#304b5d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-underline-offset:.24em}
+a:hover{color:#0a3d73}
+a:focus-visible{outline:2px solid #8b491d;outline-offset:4px}
+.site-head,.wrap,.site-foot{width:min(1220px,calc(100% - 70px));margin-inline:auto}
+.site-head{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.site-head a{color:var(--ink);text-decoration:none;font-weight:700}
+.site-head .code-link{font-weight:400;text-decoration:underline}
+.hero{padding:45px 0 40px}
+h1,h2,p{margin:0}
+h1{font:400 clamp(41px,6vw,76px)/1.15 Ridi,Batang,serif;letter-spacing:-.065em;margin-bottom:11px}
+.hero p,.label{color:var(--quiet)}
+.hero p{font-size:18px}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:37px 24px;padding-bottom:32px}
+.card{min-width:0;border-top:1px solid var(--line);padding-top:10px}
+.card>img{width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;display:block;background:#e6e7e0}
+.label{font-size:14px;font-weight:700;margin-top:13px;margin-bottom:3px}
+.card h2{font-size:clamp(19px,2vw,26px);letter-spacing:-.055em;line-height:1.25;margin-bottom:7px}
+.card p:not(.label){min-height:52px}
+.card nav{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:11px}
+.card nav a{font-weight:700}
+.site-foot{font-size:14px;color:var(--quiet);border-top:1px solid var(--line);padding:14px 0 28px}
+.article{width:min(790px,100%);margin:38px auto 62px}
+.article h1{font-size:clamp(38px,5vw,61px)}
+.article img{display:block;width:100%;height:auto;margin:22px 0}
+.article h2{margin:24px 0 7px;font-size:23px;letter-spacing:-.04em}
+.article p,.article ul,.article ol{margin:0 0 12px}
+.article code{font-size:95%;background:#e5e8e7;padding:1px 4px}
+.article-actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+@media(max-width:900px){.works{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.site-head,.wrap,.site-foot{width:calc(100% - 32px)}.hero{padding:28px 0}.works{grid-template-columns:minmax(0,1fr);gap:25px}.card p:not(.label){min-height:0}}
+a.team-play{display:inline-block;color:#fff;background:#284355;padding:7px 12px;border:1px solid #284355;text-decoration:none}
+a.team-play:hover{background:#426476;color:#fff}
+.article-actions{margin:6px 0 12px}
+.article h1{margin-top:14px}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>진정한 나를 보여주는 거울 | 장대일</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-head"><a href="../index.html">장대일</a><a class="code-link" href="https://github.com/dalejang666/iict-portfolio">GitHub 저장소</a></header>
+  <main class="wrap"><article class="article"><p class="label">What If It Existed?</p><div class="article-actions"><a href="index.html">프로그램 실행</a><a href="https://github.com/dalejang666/iict-portfolio/blob/main/assignment6/report.md">Markdown 원문</a></div><h1>진정한 나를 보여주는 거울</h1>
+<p>지금의 얼굴 위에 해마다 달랐던 학교와 관심사를 겹쳐 보여주는 거울.</p>
+<p><img src="../thumbnails/hw6.png" alt="2019년 화면의 거울과 이동 경로, 학교 및 관심사 기록"></p>
+<h2>왜 만들었나</h2>
+<p>거울을 보면 지금의 얼굴이 보이지만, 그 얼굴이 어떤 시간을 지나왔는지는 보이지 않는다. 이 작품은 그런 시간까지 비추는 거울이 있다면 어떨지 상상한 작업이다. 이사, 학교, 좋아했던 것들이 해마다 달라지는 모습을 한 사람의 얼굴 위에 겹쳐 놓았다.</p>
+<h2>무엇이 바뀌나</h2>
+<p>연도를 넘기면 학교와 지역, 당시 좋아했던 음악, 스포츠, 게임이 바뀐다. 어떤 관심사는 시간이 지나며 서서히 흐려진다. 더 자주 보지 않게 되어도 좋아했던 경험은 남는다는 생각을 반영했다. ‘그래프 보기’에서 관심과 경험이 변해 온 흐름을 한눈에 확인할 수 있다.</p>
+<h2>실행과 조작</h2>
+<ul>
+<li>‘거울 들여다보기’를 누른 뒤 +1살과 −1살 버튼으로 1살부터 21살까지 이동한다.</li>
+<li>카메라를 허용하면 거울에 자신의 모습이 비친다. 허용하지 않아도 연도별 기록을 읽고 그림을 그릴 수 있다.</li>
+<li>21살 화면의 ‘랜덤 나이 그리기’를 누르면 0~99살 중 한 나이가 나온다. 마우스로 여러 번 그리거나 그림만 지울 수 있고, 다른 나이를 뽑아 새로 그릴 수도 있다.</li>
+<li>저장 버튼을 누르면 현재 장면을 PNG로 저장한다.</li>
+</ul>
+<h2>어떻게 구현했나</h2>
+<p>p5.js의 <code>createCapture()</code>로 카메라 화면을 받고, <code>draw()</code>에서 현재 나이에 맞는 기록을 그 위에 얹었다. 나이와 항목을 배열로 관리하고, 관심사의 강도는 이미지 투명도로 나타냈다. 마지막 화면에서는 <code>random()</code>으로 나이를 뽑고 마우스가 움직인 좌표를 저장해 선을 이어 그린다.</p>
+<p>앞부분은 내가 지나온 기록이다. 마지막 거울에는 정해진 이야기를 넣지 않아, 보는 사람도 자신의 지난 모습이나 미래를 직접 그려 볼 수 있게 했다.</p>
+<p><a href="SOURCES.txt">프로그램에 사용한 이미지와 글꼴 출처</a></p>
+</article></main>
+  <footer class="site-foot">정보문화기술입문 개인 과제</footer>
+</body>
+</html>

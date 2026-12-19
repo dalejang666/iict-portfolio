@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 MLB 어워즈 후보 비교 | 장대일</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-head"><a href="../index.html">장대일</a><a class="code-link" href="https://github.com/dalejang666/iict-portfolio">GitHub 저장소</a></header>
+  <main class="wrap"><article class="article"><p class="label">Visualization</p><div class="article-actions"><a href="index.html">프로그램 실행</a><a href="https://github.com/dalejang666/iict-portfolio/blob/main/assignment5/report.md">Markdown 원문</a></div><h1>2026 MLB 어워즈 후보 비교</h1>
+<p>네 부문의 후보 12명 기록을 팀 색으로 비교하고 나만의 수상자를 고른다.</p>
+<p><img src="../thumbnails/hw5.png" alt="내셔널리그 MVP 세 후보의 기록을 팀 색 막대로 비교한 화면"></p>
+<h2>무엇을 만들었나</h2>
+<p>2026 MLB 정규시즌의 아메리칸리그와 내셔널리그 MVP 및 사이영상 후보를 비교하는 프로그램이다. 네 부문에 후보 세 명씩, 총 열두 명의 기록을 담았다. 기록을 보고 각 부문에서 나의 수상자를 고를 수 있다.</p>
+<h2>데이터와 그래프</h2>
+<p>공식 후보 발표를 기준으로 선수를 정하고, 필요한 정규시즌 기록을 <code>stats.csv</code>에 한 선수당 한 줄로 정리했다. 타격과 투구 기본 기록은 MLB, bWAR과 ERA+는 Baseball-Reference, wRC+는 FanGraphs, xERA는 Baseball Savant 자료를 참고했다.</p>
+<p>타자 화면에서는 타율, 출루율, 장타율을 구분하고 OPS도 보여준다. 투수 화면에서는 실제 평균자책점 ERA와 기대평균자책점 xERA를 함께 놓아 두 값의 차이를 볼 수 있다. 그래프 막대에는 각 팀의 대표 색 두 가지를 사용했다.</p>
+<h2>실행과 조작</h2>
+<ol>
+<li>첫 화면에서 AL MVP, NL MVP, AL 사이영상, NL 사이영상 가운데 하나를 고른다.</li>
+<li>위쪽 기록 탭을 눌러 그래프를 비교한다.</li>
+<li>후보의 ‘선택’을 누르거나 ‘처음으로’를 눌러 다른 부문으로 간다.</li>
+</ol>
+<p><code>preload()</code>에서 CSV를 읽고, <code>map()</code>으로 기록을 막대 길이에 맞췄다. 화면이나 탭을 바꿀 때는 진행값을 조금씩 올려 막대가 다시 나타나도록 했다.</p>
+<p><a href="SOURCES.txt">데이터 출처 상세 목록</a></p>
+</article></main>
+  <footer class="site-foot">정보문화기술입문 개인 과제</footer>
+</body>
+</html>

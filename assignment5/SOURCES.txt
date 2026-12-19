@@ -1,0 +1,25 @@
+2026 MLB 어워즈 후보 비교 - 데이터 출처
+
+후보 명단 (2026 BBWAA awards finalists)
+https://www.mlb.com/news/2026-bbwaa-awards-finalists
+
+MLB Stats API - 타율, 출루율, 장타율, OPS, 홈런, 도루, ERA, 탈삼진, 투구 이닝
+https://statsapi.mlb.com/api/v1/stats?stats=season&group=hitting&season=2026&sportIds=1&playerPool=All&limit=1000
+https://statsapi.mlb.com/api/v1/stats?stats=season&group=pitching&season=2026&sportIds=1&playerPool=All&limit=1000
+
+Baseball-Reference - bWAR, ERA+, WHIP, K/9 등
+https://www.baseball-reference.com/leagues/AL/2026-standard-batting.shtml
+https://www.baseball-reference.com/leagues/NL/2026-standard-batting.shtml
+https://www.baseball-reference.com/leagues/AL/2026-standard-pitching.shtml
+https://www.baseball-reference.com/leagues/NL/2026-standard-pitching.shtml
+
+FanGraphs - wRC+
+https://www.fangraphs.com/leaders/major-league
+
+Baseball Savant - xERA
+https://baseballsavant.mlb.com/leaderboard/expected_statistics?year=2026&type=pitcher&min=0&csv=true
+
+Gmarket Sans 글꼴
+https://github.com/fonts-archive/GmarketSans
+
+stats.csv는 위 자료에서 후보 12명의 정규시즌 기록을 골라 직접 정리한 파일입니다.
